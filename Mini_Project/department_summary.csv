@@ -1,0 +1,5 @@
+Department,Employee_Count,Average_Salary,Total_Monthly_Salary,Highest_Salary
+Finance,1,37500.0,37500.0,37500.0
+HR,1,35000.0,35000.0,35000.0
+IT,2,35000.0,70000.0,40000.0
+Unassigned,1,45000.0,45000.0,45000.0
